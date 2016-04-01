@@ -1,0 +1,5 @@
+Welcome to the behaving.cmd wiki
+https://github.com/lampmantech/behaving.cmd/wiki/
+
+* [[StepNamingConventions]]
+
