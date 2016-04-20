@@ -7,7 +7,6 @@
 * [[Home]]
 * [[Installation]]
 * [[StepNamingConventions]]
-* [[Steps___init__]]
 * [[Steps_steps]]
 * [[Testing]]
 * [[TitleIndex]]
