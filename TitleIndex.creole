@@ -5,9 +5,11 @@
 * [[Features_os_generic]]
 * [[FrontPage]]
 * [[Home]]
+* [[Installation]]
 * [[StepNamingConventions]]
 * [[Steps___init__]]
 * [[Steps_steps]]
+* [[Testing]]
 * [[TitleIndex]]
 
 ----

@@ -1,8 +1,8 @@
 https://github.com/lampmantech/behaving.cmd
 
-*behaving.cmd* is a command and file additional feature set for the
-`behaving`_ testing framework for Behavior-Driven-Development,
-similar to `Cucumber`_ or `lettuce`_. It focuses on command
+**behaving.cmd** is a command and file additional feature set for the
+{{{behaving}}} testing framework for Behavior-Driven-Development,
+similar to `Cucumber` or `lettuce`_. It focuses on command
 and file interactions. *behaving.cmd* is written in Python and is based
 on `behaving`_, which is based on `behave`_, and uses  `sh`_.
 
